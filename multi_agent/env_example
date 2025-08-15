@@ -1,0 +1,31 @@
+# LM-Studio
+LOCAL_QWEN30B="lm_studio/qwen/qwen3-30b-a3b"
+LOCAL_GEMMA3N="lm_studio/google/gemma-3n-e4b"
+LM_STUDIO_API_BASE="http://localhost:1234/v1"
+LM_STUDIO_API_KEY=sk-xxxxxxxxxxxxxxxxxxx
+
+# SGLang
+SGLANG_QWEN32B="openai/qwen/qwen3-32b"
+SGLANG_OPENAI_BASE_URL="http://cuadk:8000/v1"
+
+# OpenRouter
+OPENROUTER_CLAUDE = "openrouter/anthropic/claude-3.7-sonnet"
+OPENROUTER_GEMINI_FLASH="openrouter/google/gemini-2.5-flash"
+OPENROUTER_DEEPSEEK_R1="openrouter/deepseek/deepseek-r1-0528:free"
+OPENROUTER_API_KEY=sk-xxxxxxxxxxxxxxxxxxx
+
+#Kimi-K2
+KIMI_MODEL="openai/kimi-k2-0711-preview"
+OPENAI_BASE_URL="https://api.moonshot.cn/v1"
+OPENAI_API_KEY=sk-xxxxxxxxxxxxxxxxxxx
+
+#Google
+GOOGLE_GENAI_USE_VERTEXAI=FALSE
+GOOGLE_API_KEY=sk-xxxxxxxxxxxxxxxxxxx
+
+WUYING_API_KEY=sk-xxxxxxxxxxxxxxxxxxx
+
+#Qwen 
+QWEN_MODEL_DASHSCOPE="openai/qwen-plus"
+DASHSCOPE_API_KEY=sk-xxxxxxxxxxxxxxxxxxx
+DASHSCOPE_URL="https://dashscope.aliyuncs.com/compatible-mode/v1"

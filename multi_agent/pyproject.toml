@@ -1,0 +1,17 @@
+[project]
+name = "task-mgmt"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "a2a-sdk>=0.3.1",
+    "akshare>=1.17.34",
+    "google-adk>=1.10.0",
+    "gradio>=5.42.0",
+    "litellm>=1.75.5.post1",
+    "numpy>=2.3.2",
+    "pandas>=2.3.1",
+    "ta-lib>=0.6.5",
+    "uvicorn>=0.35.0",
+]
